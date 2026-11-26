@@ -4,7 +4,7 @@ Attualmente sto costruendo il mio futuro nel settore tech come aspirante **Front
 
 **Su cosa sto lavorando adesso:**
 
-- Sviluppo Front-End con **React**, HTML, CSS e JavaScript
+- Sviluppo Front-End con **React**, **HTML**, **CSS** e **JavaScript**
 - Fondamenti e programmazione con **Python**
 - Integrazione e utilizzo di **API REST**
 - Scrittura di codice pulito, organizzato e manutenibile
